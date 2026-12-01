@@ -1,0 +1,36 @@
+{
+  "SPDXID" : "SPDXRef-DOCUMENT",
+  "spdxVersion" : "SPDX-2.3",
+  "creationInfo" : {
+    "created" : "2026-11-25T14:00:00Z",
+    "creators" : [ "Organization: Renesas Electronics Corporation" ],
+    "licenseListVersion" : "3.29"
+  },
+  "name" : "rm_touch_v2.40_sbom",
+  "dataLicense" : "CC0-1.0",
+  "documentNamespace" : "https://www.renesas.com/spdx/rm_touch_v2.40",
+  "packages" : [ {
+    "SPDXID" : "SPDXRef-package-rm-touch",
+    "checksums" : [ {
+      "algorithm" : "SHA256",
+      "checksumValue" : "3f35a6b5a3265a622264b6bda86d4b4ba22770230f89914cf95756a1c4434624"
+    } ],
+    "copyrightText" : "Renesas Electronics Corporation. All rights reserved.",
+    "description" : "See the documentation included in the package.",
+    "downloadLocation" : "https://www.renesas.com/ja/document/scd/rl78-family-touch-module-software-integration-system-sample-code?language=ja",
+    "filesAnalyzed" : false,
+    "homepage" : "https://www.renesas.com/ja/software-tool/sis",
+    "licenseConcluded" : "BSD-3-Clause",
+    "licenseDeclared" : "BSD-3-Clause",
+    "name" : "rm_touch_v2.40",
+    "originator" : "Organization: Renesas Electronics",
+    "packageFileName" : "rm_touch_v2.40.zip",
+    "supplier" : "Organization: Renesas Electronics",
+    "versionInfo" : "v2.40"
+  } ],
+  "relationships" : [ {
+    "spdxElementId" : "SPDXRef-DOCUMENT",
+    "relationshipType" : "DESCRIBES",
+    "relatedSpdxElement" : "SPDXRef-package-rm-touch"
+  } ]
+}
